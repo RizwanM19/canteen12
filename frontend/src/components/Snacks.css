@@ -1,0 +1,77 @@
+.snacks-page {
+  padding: 40px 20px;
+  background-color: #4e2e1f;
+  min-height: 100vh;
+  color: #fff;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.snacks-title {
+  font-size: 18px;
+  letter-spacing: 2px;
+  color: #e0c7ac;
+  margin-bottom: 5px;
+}
+
+.snacks-heading {
+  font-size: 40px;
+  font-weight: bold;
+  color: #fff1dc;
+  margin-bottom: 40px;
+}
+
+.snack-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+.snack-card {
+  background-color: #5d331f;
+  border-radius: 12px;
+  padding: 15px;
+  width: 220px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease;
+}
+
+.snack-card:hover {
+  transform: scale(1.03);
+}
+
+.snack-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.snack-card h3 {
+  font-size: 18px;
+  margin-bottom: 5px;
+  color: #fff;
+}
+
+.snack-card p {
+  font-size: 16px;
+  margin-bottom: 12px;
+  color: #ffddbb;
+}
+
+.snack-card button {
+  background-color: #a76a3d;
+  color: #fff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+.snack-card button:hover {
+  background-color: #8d4e24;
+}

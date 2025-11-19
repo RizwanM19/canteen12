@@ -1,0 +1,81 @@
+/* src/components/MenuPage.css */
+.menu-page {
+  background-color: #4e2e1f;
+  color: #fff;
+  font-family: 'Segoe UI', sans-serif;
+  padding: 40px 20px;
+  text-align: center;
+  min-height: 100vh;
+}
+
+.menu-title {
+  font-size: 40px;
+  font-weight: bold;
+  color: #fff1dc;
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+}
+
+.menu-category {
+  margin-bottom: 40px;
+}
+
+.menu-category h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #e0c7ac;
+}
+
+.menu-items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.menu-card {
+  background-color: #5d331f;
+  border-radius: 12px;
+  padding: 15px;
+  width: 180px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease;
+  text-align: center;
+}
+
+.menu-card:hover {
+  transform: scale(1.03);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.menu-card h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.menu-card p {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #ffddbb;
+}
+
+.menu-card button {
+  background-color: #a76a3d;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.menu-card button:hover {
+  background-color: #8d4e24;
+}

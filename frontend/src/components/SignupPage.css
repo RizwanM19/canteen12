@@ -1,0 +1,105 @@
+/* src/components/SignupPage.css */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #5a2e1e;
+  color: #f3e5d8;
+}
+
+.signup-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #5a2e1e;
+  padding: 20px;
+}
+
+.signup-container {
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+
+.logo {
+  height: 60px;
+  margin-bottom: 10px;
+}
+
+.brand-name {
+  font-family: 'Great Vibes', cursive;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.welcome-text {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.subtext {
+  font-size: 14px;
+  color: #e6cfc0;
+  margin-bottom: 20px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  background-color: #774834;
+  border: none;
+  border-radius: 8px;
+  color: #f3e5d8;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.password-wrapper {
+  position: relative;
+}
+
+.password-wrapper .input-field {
+  padding-right: 40px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #d8b6a3;
+  font-size: 16px;
+}
+
+.signup-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #f3e5d8;
+  color: #5a2e1e;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.signup-btn:hover {
+  background-color: #ebdbc7;
+}
+
+.login-text {
+  font-size: 13px;
+  color: #e6cfc0;
+}
+
+.login-text a {
+  color: #ffffff;
+  text-decoration: underline;
+}
